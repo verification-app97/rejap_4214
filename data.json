@@ -1,0 +1,14 @@
+[
+  {
+    "codigo": "4c5fe3f2-f25e-4629-84f3-555da05dd5a5",
+    "consulta": "010-9734",
+    "emision": "23/12/2026",
+    "validez": "23/12/2027",
+    "interno": "efd6a586-227c-3ac2-a2e7-50cea3e1377e",
+    "estado": "VIGENTE",
+    "logo": "L1.png",
+    "imagen": "ROLANDO.jpeg",
+    "advertencia": "Si los datos coinciden con el documento impreso, el certificado se considera válido.",
+    "boton": "REJAP"
+  }
+]

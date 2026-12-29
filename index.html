@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Verificación de Certificado | Magistratura</title>
+
+  <link rel="icon" type="image/png" href="L2.png">
+
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- OVERLAY -->
+  <div class="overlay"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <div class="logo-box">
+      <img src="L1.png" alt="Logo">
+    </div>
+
+    <nav class="nav desktop-nav">
+      <a href="#">Inicio</a>
+      <a href="#">Consejo de la Magistratura</a>
+    </nav>
+
+    <div class="menu-btn" id="menuBtn">
+      ☰
+    </div>
+
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#">Inicio</a>
+    <a href="#">Consejo de la Magistratura</a>
+  </div>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <div class="glass-card">
+
+      <h1>Verificación de Certificados</h1>
+
+      <p>Ingrese el código del certificado para verificarlo.</p>
+
+      <div class="search-box">
+
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Ingrese el código del certificado"
+        >
+
+        <button class="clear-btn" id="clearBtn">✕</button>
+
+        <button class="search-btn" id="searchBtn">Verificar</button>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+
+    <div class="modal">
+
+      <div class="modal-header">
+
+        <span>Resultado de la Consulta</span>
+
+        <button class="close-modal" id="closeModal">✕</button>
+
+      </div>
+
+      <div class="modal-body">
+
+        <div class="certificate-box">
+
+          <!-- LOGO -->
+          <div class="modal-logo">
+            <img id="modalLogo" src="" alt="Logo Magistratura">
+          </div>
+
+          <!-- ALERTA -->
+          <div class="top-warning">
+            <strong>Importante:</strong>
+            <span id="advertencia"></span>
+          </div>
+
+          <!-- ESTADOS -->
+          <div class="status-row">
+
+            <div class="status success">
+              Respuesta Obtenida
+            </div>
+
+            <div class="status number" id="consultaNumero">
+              N° Consulta: 000000
+            </div>
+
+          </div>
+
+          <!-- CONTENEDOR -->
+          <div class="document-wrapper">
+
+            <!-- BARRA SUPERIOR -->
+            <div class="fixed-data-bar">
+
+              <div class="data-box">
+                <span class="green-text">Buscar:</span>
+                <span id="certCode"></span>
+              </div>
+
+              <div class="data-box">
+                <span>Emisión:</span>
+                <span class="green-text" id="fechaEmision"></span>
+              </div>
+
+              <div class="data-box">
+                <span>Validez:</span>
+                <span class="green-text" id="fechaValidez"></span>
+              </div>
+
+            </div>
+
+            <!-- DOCUMENTO -->
+            <div class="document-scroll">
+              <img
+                id="documentoImg"
+                src=""
+                alt="Certificado"
+                class="document-image"
+              >
+            </div>
+
+            <!-- BARRA INFERIOR -->
+            <div class="bottom-fixed-bar">
+
+              <button class="bottom-btn small-btn" id="botonExtra"></button>
+
+              <button class="bottom-btn status-btn" id="estadoBtn">
+                Estado: <strong id="estadoTexto"></strong>
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script src="app.js"></script>
+
+</body>
+</html>
